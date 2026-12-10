@@ -1,0 +1,18 @@
+# Local files and secrets
+backend/storage/
+backend/.venv/
+.env
+.env.*
+!.env.example
+
+# Frontend packages and output
+frontend/node_modules/
+frontend/dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environnements virtuels Python
+.venv*/
+backend/.venv*/

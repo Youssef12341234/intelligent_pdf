@@ -1,0 +1,2 @@
+{"question":"Quelle action le document recommande-t-il pour [sujet] ?","relevant_sources":[{"filename":"nom_exact_du_pdf.pdf","page_number":1}],"reference_answer":"Résumé attendu, sans ajouter d’information absente du PDF."}
+{"question":"Combien de [élément] sont mentionnés ?","relevant_sources":[{"filename":"nom_exact_du_pdf.pdf","page_number":2}],"reference_answer":"Valeur attendue d’après la page de référence."}
